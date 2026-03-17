@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #222;
+  color: white;
+}
+
+#game {
+  margin-top: 20px;
+}
+
+.card {
+  display: inline-block;
+  padding: 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.red { background-color: red; }
+.green { background-color: green; }
+.blue { background-color: blue; }
+.yellow { background-color: gold; color: black; }
+
+#top-card {
+  margin: 20px;
+  font-size: 20px;
+}
